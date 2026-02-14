@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+.prettierrc
+.vscode
+dist/
+.DS_Store
+notes/
+.cline
+.agents
+.env
+AGENTS.md
