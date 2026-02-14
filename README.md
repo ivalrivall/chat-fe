@@ -27,7 +27,7 @@ Here is how to setup this template:
 <p>1. Clone the repository.</p>
 
 ```bash
-git clone https://github.com/demon-bixia/Avian-Template.git
+git clone https://github.com/ivalrivall/chat-fe.git
 ```
 
 <p>2. Install dependencies.</p>
